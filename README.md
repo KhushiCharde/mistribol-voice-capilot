@@ -25,3 +25,8 @@ MistriBol turns a simple Bluetooth neckband or earbud into a hands-free site ass
 ## Submission Status
 
 This repository is part of the hackathon submission for **MistriBol** 
+## Quick Run
+
+```bash
+python app.py
+```
